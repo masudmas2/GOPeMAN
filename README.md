@@ -1,4 +1,3 @@
-# GOPeMAN
 # GOPeMAN — Version 2.0 Publication Package
 
 ## Scientific status

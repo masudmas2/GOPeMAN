@@ -1,0 +1,14 @@
+REPRODUCTION CHECK — GOPeMAN v2.0
+
+Archived dataset: 85 rows
+Baseline in-sample R^2: 0.3787
+Baseline LOOCV R^2: 0.2829
+Exploratory P_GOP Pearson correlation with baseline LOOCV residual: r=+0.082, p=0.4579
+Exploratory in-sample P_GOP coefficient: 4.00765
+Exploratory in-sample P_GOP standard error: 2.41835
+Exploratory in-sample P_GOP t-test: p=0.1014
+Exploratory augmented-model F test: p=0.1014
+
+These P_GOP results are exploratory because P_GOP was introduced after the archived pilot existed. They are not confirmatory evidence.
+
+Note: the 10-event §7.1 pilot is described in the manuscript but its raw input is not bundled in this package, so that section is not claimed to be fully byte-for-byte reproducible from the package alone.
